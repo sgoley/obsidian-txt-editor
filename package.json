@@ -1,7 +1,7 @@
 {
-	"name": "obsidian-sample-plugin",
+	"name": "obsidian-txt-editor",
 	"version": "1.0.0",
-	"description": "This is a sample plugin for Obsidian (https://obsidian.md)",
+	"description": "Obsidian plugin for general text/code editing with rainbow-style CSV/TSV column highlighting.",
 	"main": "main.js",
 	"type": "module",
 	"scripts": {

@@ -1,11 +1,9 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "obsidian-txt-editor",
+	"name": "Text Files and Code Editor",
 	"version": "1.0.0",
 	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"description": "Use Obsidian as a general text editor by opening many text/code files with rainbow CSV/TSV highlighting.",
+	"author": "TXT Editor Contributors",
 	"isDesktopOnly": false
 }

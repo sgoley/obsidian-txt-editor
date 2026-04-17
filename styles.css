@@ -1,8 +1,77 @@
-/*
+.theme-light {
+	--txt-editor-rainbow-col-0: hsl(356 72% 38%);
+	--txt-editor-rainbow-col-1: hsl(22 80% 34%);
+	--txt-editor-rainbow-col-2: hsl(42 72% 30%);
+	--txt-editor-rainbow-col-3: hsl(89 64% 28%);
+	--txt-editor-rainbow-col-4: hsl(148 62% 28%);
+	--txt-editor-rainbow-col-5: hsl(182 68% 30%);
+	--txt-editor-rainbow-col-6: hsl(208 72% 34%);
+	--txt-editor-rainbow-col-7: hsl(232 76% 36%);
+	--txt-editor-rainbow-col-8: hsl(260 68% 40%);
+	--txt-editor-rainbow-col-9: hsl(292 62% 36%);
+	--txt-editor-rainbow-col-10: hsl(322 68% 38%);
+	--txt-editor-rainbow-col-11: hsl(340 66% 36%);
+}
 
-This CSS file will be included with your plugin, and
-available in the app when your plugin is enabled.
+.theme-dark {
+	--txt-editor-rainbow-col-0: hsl(355 82% 75%);
+	--txt-editor-rainbow-col-1: hsl(24 89% 73%);
+	--txt-editor-rainbow-col-2: hsl(47 83% 71%);
+	--txt-editor-rainbow-col-3: hsl(88 72% 71%);
+	--txt-editor-rainbow-col-4: hsl(141 70% 72%);
+	--txt-editor-rainbow-col-5: hsl(181 74% 73%);
+	--txt-editor-rainbow-col-6: hsl(205 78% 75%);
+	--txt-editor-rainbow-col-7: hsl(225 80% 76%);
+	--txt-editor-rainbow-col-8: hsl(253 78% 77%);
+	--txt-editor-rainbow-col-9: hsl(287 71% 76%);
+	--txt-editor-rainbow-col-10: hsl(314 75% 76%);
+	--txt-editor-rainbow-col-11: hsl(338 78% 76%);
+}
 
-If your plugin does not need CSS, delete this file.
+.cm-line .txt-editor-rainbow-col-0 {
+	color: var(--txt-editor-rainbow-col-0);
+}
 
-*/
+.cm-line .txt-editor-rainbow-col-1 {
+	color: var(--txt-editor-rainbow-col-1);
+}
+
+.cm-line .txt-editor-rainbow-col-2 {
+	color: var(--txt-editor-rainbow-col-2);
+}
+
+.cm-line .txt-editor-rainbow-col-3 {
+	color: var(--txt-editor-rainbow-col-3);
+}
+
+.cm-line .txt-editor-rainbow-col-4 {
+	color: var(--txt-editor-rainbow-col-4);
+}
+
+.cm-line .txt-editor-rainbow-col-5 {
+	color: var(--txt-editor-rainbow-col-5);
+}
+
+.cm-line .txt-editor-rainbow-col-6 {
+	color: var(--txt-editor-rainbow-col-6);
+}
+
+.cm-line .txt-editor-rainbow-col-7 {
+	color: var(--txt-editor-rainbow-col-7);
+}
+
+.cm-line .txt-editor-rainbow-col-8 {
+	color: var(--txt-editor-rainbow-col-8);
+}
+
+.cm-line .txt-editor-rainbow-col-9 {
+	color: var(--txt-editor-rainbow-col-9);
+}
+
+.cm-line .txt-editor-rainbow-col-10 {
+	color: var(--txt-editor-rainbow-col-10);
+}
+
+.cm-line .txt-editor-rainbow-col-11 {
+	color: var(--txt-editor-rainbow-col-11);
+}
